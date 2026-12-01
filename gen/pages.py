@@ -456,7 +456,7 @@ def security():
     b += section("local", "HOW IT RUNS", "Built to stay yours.", "", checks(LOCAL_LINES + ["What we build is yours. If we part ways, it keeps running on your machines."]),
                  cls="section soft")
     b += faq(qa, h2="Questions about data.")
-    b += '<section class="section" style="padding-top:0"><div class="wrap"><p class="small-print">For how this website and the booking page handle your details, read the <a class="text-link" href="%s">privacy page</a>. For the limits of the free Palette app today, see <a class="text-link" href="%s">Palette</a>.</p></div></section>' % (p.u("privacy"), p.u("palette"))
+    b += '<section class="section" style="padding-top:0"><div class="wrap"><p class="small-print">For how this website and the booking page handle your details, read the <a class="text-link" href="%s">privacy page</a>. For the limits of the free app today, see <a class="text-link" href="%s">the free app</a>.</p></div></section>' % (p.u("privacy"), p.u("palette"))
     b += closing(p, "Ask us anything about your data.", sub="On a call, we'll show you exactly what would run where for your business.")
     return p, b
 
@@ -467,9 +467,17 @@ def about():
     p = Page("about", "w04", "About | Mission Canvas",
              "Mission Canvas builds private AI for small and medium businesses, from San Francisco. The team, what we believe, and why.",
              og="about", crumbs=[("Home", ""), ("About", "about")])
-    b = hero(p, "AI should back up your expertise, not replace it.", None,
-             "We help businesses put what they already know to work, with AI they own and can answer for.",
+    b = hero(p, "Designing the future of human and AI collaboration.", None,
+             "Mission Canvas exists to help every person and every organization design, understand and continuously improve "
+             "the work that matters most, through AI they can actually answer for.",
              photo=P("A14"), alt=ALT("A14"), eyebrow="ABOUT MISSION CANVAS", size=(960, 960))
+    b += section("mission", "OUR MISSION", "AI should not replace human expertise. It should amplify it.",
+                 "We are building toward a world where intelligent systems help people spend less time searching, organizing and "
+                 "repeating work, and more time creating, solving problems, caring for others and making decisions that matter.")
+    b += section("vision", "OUR VISION", "Every important workflow should be visible, improvable and trusted.",
+                 "Spreadsheets transformed finance. Computer-aided design transformed engineering. Mission Canvas aims to do the same "
+                 "for knowledge work: a system where people can see how work flows, understand how decisions were made, and improve "
+                 "the way they work over time.", cls="section soft")
     b += section("team", "THE TEAM", "The people you'll talk to.", "",
                  '<ul class="team">'
                  '<li><h3>Jason Covington</h3><p>Fractional CFO, CPO and COO practice.</p></li>'
@@ -525,7 +533,7 @@ def partners():
     b += section("after", "AFTER THE HANDOVER", "Your name is on the introduction. Ours is on the fixes.", "",
                  tiles([("18 months of fixes, at no charge.", "If something we built stops working, fixing it is our job."),
                         ("Support agreed up front.", "Who checks the result and who supports the customer is written down before the work starts."),
-                        ("Palette, to show what's possible.", "Our free app runs local AI on your own files, so you can show a customer, not just describe it.")]),
+                        ("The free app, to show what's possible.", "Our free app runs local AI on your own files, so you can show a customer, not just describe it.")]),
                  cls="section soft")
     b += closing(p, "Let's talk about one of your customers.")
     return p, b
@@ -545,7 +553,7 @@ def faq_page():
           ("Do we need new hardware?", "Usually not. We check your existing computers against the job. Anything extra is agreed in the quote."),
           ("Can we keep the tools we use today?", "Yes. We build around the tools, files and exports you already use."),
           ("Can my bookkeeper or IT firm bring you in?", "Yes. We work with the advisers a business already trusts. <a href=\"../partners/\">How partnering works</a>."),
-          ("What is Palette?", "Our free desktop app for Mac, Windows and Linux. It runs local AI on your own files, one folder at a time, and every line it writes links back to its source.")]
+          ("Is there something I can try myself?", "Yes: our free app for Mac, Windows and Linux. It runs private AI on your own files, one folder at a time, and every line it writes links back to its source. <a href=\"../palette/\">Try the free app</a>.")]
     p = Page("faq", "w16", "Questions about private AI for your business | Mission Canvas",
              "What owners ask before a call: what Mission Canvas is, who it's for, what it costs, who owns it, and where your data goes.",
              og="faq", crumbs=[("Home", ""), ("Questions", "faq")], ld=[faq_ld(qa)])
@@ -568,19 +576,19 @@ def _downloads(p):
 
 
 def palette():
-    p = Page("palette", "w18", "Palette: a free local AI app for your documents | Mission Canvas",
-             "Palette is a free desktop app for Mac, Windows and Linux. Give it one folder: it reads only what you allow, on your computer, and every line leads back to its source.",
-             og="palette", crumbs=[("Home", ""), ("Palette", "palette")],
-             ld=[{"@type": "SoftwareApplication", "name": "Palette", "applicationCategory": "BusinessApplication",
+    p = Page("palette", "w18", "The free Mission Canvas app: private AI on your own files",
+             "The free Mission Canvas app for Mac, Windows and Linux. Give it one folder: it reads only what you allow, on your computer, and every line leads back to its source.",
+             og="palette", crumbs=[("Home", ""), ("Free app", "palette")],
+             ld=[{"@type": "SoftwareApplication", "name": "Mission Canvas app (Palette)", "applicationCategory": "BusinessApplication",
                   "operatingSystem": "macOS, Windows, Linux", "softwareVersion": "0.4.6",
                   "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "publisher": {"@id": "https://missioncanvas.ai/#org"}}])
-    b = hero(p, "Palette. Try private AI on your own files.", "It asks first. Then it shows its work.",
-             "A free app for your computer. Give it one folder. It reads only what you allow, and every line it writes leads back to the sentence it came from.",
-             photo=P("A22"), alt=ALT("A22"), eyebrow="FREE APP", secondary=("Download Palette", "#download"), size=(960, 960))
+    b = hero(p, "Try private AI on your own files.", "It asks first. Then it shows its work.",
+             "Our free app for your computer. Give it one folder. It reads only what you allow, and every line it writes leads back to the sentence it came from.",
+             photo=P("A22"), alt=ALT("A22"), eyebrow="FREE APP", secondary=("Download the free app", "#download"), size=(960, 960))
     b += section("download", "DOWNLOAD", "Free. No account. No card.",
                  "Version 0.4.6, released 23 November 2026. The Mac app is signed and notarized; the Windows installer is code-signed.",
                  _downloads(p) + '<p class="small-print">On Windows in this release you can create, shape, download and print documents. File and voice-note attachments, '
-                 'local mail and calendar, and saving to a chosen folder are not yet available there. Palette runs on a computer; on a phone, send yourself this page.</p>')
+                 'local mail and calendar, and saving to a chosen folder are not yet available there. It runs on a computer; on a phone, send yourself this page. Its working name is Palette, so you may see that name inside the app.</p>')
     b += section("watch", "SEE IT WORK", "Ask, change, read it back.",
                  "One take on the sample notes: a spoken request finds nineteen facts and the document appears; a change becomes a new version; then it reads the document aloud with a voice that runs on the machine.",
                  figure(p, None, "", "105 seconds, unedited. Recorded 21 September 2026.", video="media/demos/palette-2026-09-21.mp4", poster="palette/demo-poster.webp"),
@@ -601,21 +609,21 @@ def palette():
     b += section("fit", "WHAT IT'S FOR", "Good for documents where a wrong sentence is expensive.",
                  "Reviews, briefs and summary sheets assembled from scattered notes; finding where a number came from. It isn't for web search, your inbox, "
                  "errands or free writing. Today it reads plain text files (.txt, .md, .csv, .json, .ics); PDFs and Office files are listed and skipped, and it tells you so.")
-    b += closing(p, "Want it built around your business?", eyebrow="PALETTE IS THE APP. MISSION CANVAS IS THE COMPANY.",
-                 sub="Palette shows what private AI can do on your files. We build the version made for your business.")
+    b += closing(p, "Want it built around your business?", eyebrow="THE FREE APP IS THE START",
+                 sub="The free app shows what private AI can do on your files. We build the version made for your business.")
     return p, b
 
 
 def apps():
     p = Page("apps/", "w05", "Download the apps | Mission Canvas",
-             "Desktop apps for Mac, Windows and Linux that run on your own computer: Palette, the education workspace, and the command line.",
+             "Desktop apps for Mac, Windows and Linux that run on your own computer: the free app, the education workspace, and the command line.",
              og="apps", crumbs=[("Home", ""), ("Download", "apps/")])
     b = hero(p, "Download the apps.", None, "Desktop apps for Mac, Windows and Linux. They run on your own computer.", eyebrow="DOWNLOAD")
     edu = "https://github.com/pretendhome/lingua-viva/releases/download/desktop-v0.2.108/"
-    b += section("palette-dl", "PALETTE", "Palette: free. Try it on your own files.", "", _downloads(p)
+    b += section("palette-dl", "THE FREE APP", "The free app: try it on your own files.", "", _downloads(p)
                  + '<p class="small-print">Mac: open the .dmg and drag the app into Applications. Windows: run the -Setup.exe installer. '
                    'Linux: open the .deb with your software installer, or run <code>sudo apt install ~/Downloads/MissionCanvas.deb</code>. '
-                   '<a class="text-link" href="%s">About Palette</a></p>' % p.u("palette"))
+                   '<a class="text-link" href="%s">About the free app</a></p>' % p.u("palette"))
     b += section("edu", "EDUCATION", "The education workspace.", "",
                  '<div class="downloads"><a class="btn btn-outline" href="%sLinguaViva.dmg">Mac ↓</a><a class="btn btn-outline" href="%sLinguaViva-Setup.exe">Windows ↓</a>'
                  '<a class="btn btn-outline" href="%sLinguaViva.AppImage">Linux ↓</a></div>' % (edu, edu, edu)
@@ -698,8 +706,8 @@ def gpt01():
     b += section("example", "AN EVERYDAY CHECK", "Follow one number back to the ledger.",
                  "A total looks wrong, and a reviewer opens several exports to find the entries behind it. A tool built for that check points to the rows "
                  "behind the difference, so the reviewer decides what needs a second look.",
-                 figure(p, "palette/claims.webp", "Palette showing each claim beside the sentence and file it came from.",
-                        "In Palette, every claim sits beside the sentence and file it came from. Sample notes."))
+                 figure(p, "palette/claims.webp", "The free app showing each claim beside the sentence and file it came from.",
+                        "In the free app, every claim sits beside the sentence and file it came from. Sample notes."))
     b += section("stay", "WHAT STAYS, WHAT CAN LEAVE", "Your files stay on your computers.", "",
                  checks(["The tool lists the files without opening them, and reads only what you allow.",
                          "An outside service, if one is ever used, receives only what the agreed task needs, with your permission.",

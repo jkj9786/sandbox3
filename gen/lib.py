@@ -15,7 +15,7 @@ CTA_NOTE = "A conversation about your business. No technical knowledge needed."
 SOCIAL = [("LinkedIn", "https://www.linkedin.com/company/mission-canvas/"), ("X", "https://x.com/missioncanvas"),
           ("YouTube", "https://www.youtube.com/@missioncanvas"), ("Instagram", "https://www.instagram.com/mission_canvas_ai/"),
           ("Bluesky", "https://bsky.app/profile/mission-canvas.bsky.social"), ("Threads", "https://www.threads.com/@mission_canvas_ai")]
-NAV = [("How it works", "how-it-works"), ("Industries", "canvases/"), ("Healthcare", "canvases/healthcare"), ("Pricing", "pricing"), ("Palette", "palette"), ("About", "about")]
+NAV = [("How it works", "how-it-works"), ("Industries", "canvases/"), ("Healthcare", "canvases/healthcare"), ("Pricing", "pricing"), ("Free app", "palette"), ("About", "about")]
 FOOT = [
     ("Industries", [("Healthcare", "canvases/healthcare"), ("Construction and real estate", "canvases/construction"),
                     ("Office and administration", "canvases/office"), ("Shops and local services", "canvases/local-business"),
@@ -23,7 +23,7 @@ FOOT = [
     ("Mission Canvas", [("How it works", "how-it-works"), ("Pricing", "pricing"), ("Your data", "security"),
                         ("Questions", "faq"), ("What is Mission Canvas", "what-is-mission-canvas"), ("Why Mission Canvas", "why-mission-canvas")]),
     ("Company", [("About", "about"), ("Partners", "partners"), ("Press", "press"), ("Privacy", "privacy")]),
-    ("Palette", [("Palette, free app", "palette"), ("Download the apps", "apps/"), ("Developer docs", "docs")]),
+    ("The free app", [("Try the free app", "palette"), ("Download the apps", "apps/"), ("Developer docs", "docs")]),
 ]
 
 e = html.escape
@@ -243,8 +243,8 @@ def palette_band(page):
     return """<section class="palette-band" aria-labelledby="palette-h">
   <div class="wrap palette-row">
     <div><h2 id="palette-h">Want to try it yourself first?</h2>
-    <p>Palette is our free app. Download it, point it at a folder, and see private AI work on your own files.</p></div>
-    <a class="btn btn-outline" href="%s">See Palette <span aria-hidden="true">→</span></a>
+    <p>Our free app runs on your own computer. Download it, point it at a folder, and see private AI work on your own files.</p></div>
+    <a class="btn btn-outline" href="%s">Try the free app <span aria-hidden="true">→</span></a>
   </div>
 </section>
 """ % page.u("palette")
