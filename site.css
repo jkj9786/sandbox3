@@ -270,3 +270,5 @@ nav a[aria-current="page"]{color:var(--terracotta);text-decoration:underline;tex
 
 .story{margin-top:36px;padding:28px 30px;background:var(--paper);border:1px solid var(--sand);border-left:4px solid var(--clay);border-radius:14px}
 .story .statement{margin-top:4px}
+
+.panel-close{margin-top:26px;font:700 clamp(1.25rem,2.4vw,1.7rem)/1.2 var(--head);color:var(--ember);letter-spacing:-.01em}
