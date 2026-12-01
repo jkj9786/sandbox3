@@ -172,15 +172,73 @@ We build it around how you work, run it on your computers, and hand it over. One
 WHAT SETS THE PRICE
 The price follows what we build.
 Every Mission Canvas build is made of building blocks, such as answering calls, booking appointments, creating and reading invoices, reading and filing documents, searching your files, reminders and follow-ups and reports. A simple build uses a few blocks we've already made. A build shaped around how your business makes money uses more of them, and some we make just for you. The more blocks your build needs, the higher the price.
+LEVEL 1
 A few ready-made blocks
 The quickest and lowest-priced build. We set up blocks we've already made, in your words and on your computers.
 Example: a front desk that answers calls, books appointments and sends reminders.
+LEVEL 2
 More blocks, connected
 Several blocks working together and connected to the tools and exports you already use.
 Example: invoices read, checked against orders, filed, and summed up in a weekly report.
+LEVEL 3
 Blocks built for you
 Shaped around your business model, with new blocks made for work no one else does quite like you.
 Example: a clinic's patient flow, scheduling and handovers, built around its own rules.
+B-01
+Answering calls
+B-02
+Booking appointments
+B-03
+Reminders and follow-ups
+B-04
+Call summaries
+B-05
+Handover to a person
+FIG. 01
+BUILD — FRONT DESK
+BLOCKS 005
+B-01
+Creating and reading invoices
+B-02
+Reading and filing documents
+B-03
+Searching your files
+B-04
+Filling forms
+B-05
+Reminders and follow-ups
+B-06
+Reports
+B-07
+Handover to a person
+FIG. 02
+BUILD — OFFICE
+BLOCKS 007
+B-01
+Patient flow
+B-02
+Booking appointments
+B-03
+Answering calls
+B-04
+Reading intake forms
+B-05
+Reading and filing documents
+B-06
+Searching your files
+B-07
+Handover to a person
+B-08
+Reminders and follow-ups
+B-09
+Reports
+MADE FOR YOU
++ Triage rules
+MADE FOR YOU
++ Your own handovers
+FIG. 03
+BUILD — CLINIC
+BLOCKS 011 · 2 MADE FOR YOU
 A building block we've already made
 A building block made for you
 You see the list of blocks, and the price, before you commit.
