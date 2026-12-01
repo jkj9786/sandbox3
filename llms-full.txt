@@ -1287,6 +1287,8 @@ No cookies and no tracking.
  This site sets no cookies and runs no analytics today. If we ever add visitor counts, they'll be cookie-free, hosted by us, and listed here first.
 Booking a call.
  Calls are booked on a page run by Zoho Bookings, and the video call runs on Zoho Meeting. What you enter there, and the time you choose, goes to Zoho Bookings and to us. Please keep customer names and confidential details out of the booking form; you can say more on the call.
+Which ad or post brought you.
+ If you arrive from one of our ads or posts, its short code stays in your own browser for this visit only (no cookie), so a call you book is counted for that ad or post. Nothing about you is sent to us until you book.
 Why we collect it.
  Only to arrange and hold your call, and to follow up about it. We don't sell it, rent it or use it for advertising.
 THE SOFTWARE WE BUILD
